@@ -24,9 +24,9 @@ pre-commit:
       glob: "*.{js,ts,jsx,tsx}"
       run: npx tsc-files --noEmit
 
-    - name: actionlint
+    - name: arbitre
       glob: ".github/workflows/*.{yml,yaml}"
-      run: actionlint -color
+      run: arbitre --color
 
     # - run: yarn eslint {staged_files}
     #   glob: "*.{js,ts,jsx,tsx}"
